@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: CNC Mill Control
+abstract: >-
+  Firmware for a CNC milling machine prototype on an Arduino Uno: a door interlock, a timed cutting cycle, a tool fault input and a latched emergency stop on a hardware interrupt, tested on a simulated board.
+authors:
+  - family-names: Adjei
+    given-names: Isaac
+    website: https://isaacadjei.me
+version: 1.0.0
+date-released: "2026-12-25"
+repository-code: https://github.com/zaccesss/cnc-mill-control
+url: https://isaacadjei.me/projects/cnc-control
+license: MIT
+type: software
+keywords:
+  - arduino
+  - avr
+  - embedded systems
+  - CNC
+  - interlock
+  - state machine
